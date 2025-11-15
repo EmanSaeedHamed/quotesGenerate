@@ -1,0 +1,14 @@
+/* @media screen and (min-width:660px){
+    .header{
+        font-size: 20px;
+    }
+    .container{
+        display: flex;
+        justify-content: space-between;
+    }
+    ul{
+        display: flex;
+        column-gap: 20px;
+        
+    }
+} */

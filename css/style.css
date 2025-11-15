@@ -1,0 +1,52 @@
+:root{
+    --body-color: #fff;
+    --box-color: linear-gradient(
+    to bottom,
+    #FFD8D8,
+    #FFDFD3,
+    #FFF9CA
+);
+    --author-color: #444747;
+    --quote-color: #740936;
+    --theme-color: gray;
+}
+
+.dark{
+    --body-color: #000000;
+    --box-color: linear-gradient(to bottom, #86003C, #000000);
+    --author-color: #000000;
+    --quote-color: #d11067;
+    --theme-color: rgb(255, 145, 0);
+}
+
+body{
+    background-color: var(--body-color);
+}
+div div{
+    background: var(--box-color);
+    height: 75vh;
+}
+#author{
+    color: var(--author-color);
+}
+#quote{
+    color: var(--quote-color);
+}
+.btn{
+    background-color: var(--quote-color);
+    color: white;
+}
+.btn:hover{
+    background-color: rgb(85, 27, 46);
+    color: white;
+}
+div span{
+    width: 1.875rem;
+    height: 1.875rem;
+    background-color: var(--body-color);
+    display: block;
+}
+div span i{
+    font-size: 1.875rem;
+    color: var(--theme-color);
+}
